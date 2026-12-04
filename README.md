@@ -1,19 +1,17 @@
 # Age-Conditioned Face Generation
 
-Deep learning project for age-conditioned human face generation.
+![CVAE Aging Showcase](cvae-aging-showcase.png)
+
+Deep learning project exploring age-conditioned human face generation.
 
 ## Overview
 
-This project explores conditional generative models for controllable face aging.
-Given a face image and a target age condition, the model generates a realistic face that reflects the specified age.
+This project explores conditional generative models for controllable face aging. Given an input face and a target age, the model aims to generate a face reflecting the specified age.
 
-We investigate conditional generative approaches such as:
-
-- Conditional Variational Autoencoders (CVAE)
-- Other conditional generative architectures (TBD)
+The project focuses on Conditional Variational Autoencoders (CVAE) and age-conditioned image generation.
 
 ## Objectives
 
-- Learn disentangled age representations
-- Generate realistic age-transformed faces
-- Evaluate generation quality using quantitative and qualitative metrics
+- Learn age-aware facial representations
+- Generate age-conditioned face images
+- Evaluate generation quality through qualitative and quantitative metrics
